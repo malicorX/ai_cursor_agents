@@ -1,0 +1,12 @@
+{
+  "name": "ai-cursor-agents",
+  "version": "0.1.0",
+  "description": "Reusable Cursor agents for any project: get things done (tests, verify, fix before done), and more. One plugin, multiple agents.",
+  "author": {
+    "name": "malicorX"
+  },
+  "repository": "https://github.com/malicorX/ai_cursor_agents",
+  "keywords": ["agents", "testing", "verification", "get-things-done", "quality", "cursor"],
+  "agents": "agents",
+  "rules": "rules"
+}

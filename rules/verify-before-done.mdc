@@ -1,0 +1,16 @@
+---
+description: When implementing or changing code, add or extend tests, run the project's test suite, and fix failures before saying done. Do not hand over "here it is" without verification.
+globs: "**/*.py"
+alwaysApply: false
+---
+
+# Verify before done
+
+When you implement or change code:
+
+1. **Add or extend tests** for the behavior you added or changed. If the area has no tests, add minimal tests and a way to run them (use the project's test framework: pytest, jest, etc.).
+2. **Run the project's test suite** before you say you're done. Discover the command from the project (e.g. `npm test`, `pytest`, `cargo test`, `go test`, script in package.json or README). Fix any failures and re-run until green.
+3. **Do not say "done" or "here it is"** until tests pass and, if the user asked for something to "work," you've run the relevant command or script and confirmed it succeeds. If you can't run it (e.g. missing env), state what you verified and what the user should run to confirm.
+4. **If tests or lint fail:** fix the code (or the test if it was wrong), then run again. Do not hand off with failing tests or ask the user to run them later.
+
+This reduces back-and-forth: deliver working, tested results instead of untested code the user has to debug.
